@@ -1,0 +1,16 @@
+ #dark{
+
+    background-color: black;
+    color:rgb(197, 254, 255);
+ 
+ p {
+     background-color: rgb(255, 213, 236);
+     color:rgb(255, 88, 172);
+ }
+
+ h3 {
+     background-color: rgb(159, 159, 159);
+     color: rgb(255, 201, 241) ;
+     padding: 20px;
+ }
+}
