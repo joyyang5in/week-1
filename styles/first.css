@@ -1,16 +1,16 @@
  #light {
 
    border:5px solid rgb(255, 204, 229);
-   background-color: rgb(255, 180, 221);
+   background-color: rgb(255, 186, 225);
     background-color: rgb(255, 255, 255);
-     color: rgb(255, 147, 201);
+     color: rgb(171, 238, 255);
  }
  body {
  
  }
 
  .piglet{
-    background-color: rgb(255, 180, 221);
+    background-color: rgb(255, 210, 235);
     color: rgb(39, 20, 5);
     padding: 30px;
  }
