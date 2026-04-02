@@ -67,19 +67,33 @@
      
      
      function howAreYou(){
-      let mood = prompt("How are you?");
+      let feelings = prompt("How are you feeling?");
+      respond (feelings);
+     }
+     function respond(mood){
+
       if (mood === "sleepy") {
       alert('wake up!');
       }else{
       alert("oh you're feeling " + mood + ".")
      }
-     console.log(mood);
     }
-
-
-      
-      
-
+    
+     console.log("mood", typeof mood);
+     console.log("hi");
+     if(true){
+      let insideIf = 'yep';
+     console.log(typeof insideIf);
+    }
+    
+    function addTwo(value){
+        console.log(value+2);
+        return value+2;
+    }
+    addTwo(5)
+    let result = addTwo(9);
+    console.log("result", result);
+    
     </script>
     <footer>
      <p>
